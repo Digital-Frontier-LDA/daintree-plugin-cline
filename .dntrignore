@@ -1,0 +1,9 @@
+# Static handback evidence stays out of the packaged .dntr
+EVIDENCE.md
+fixtures/
+
+# Local tooling/session state: excluded from packaging only.
+# This plugin never creates or modifies these directories.
+.claude/
+.planning/
+audit-logs/
