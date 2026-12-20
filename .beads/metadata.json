@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "daintree_plugin_cline",
+  "project_id": "835052d8-2170-4b30-9700-b232193425bd"
+}
